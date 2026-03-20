@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Stackly Grocery</title>
+    <meta name="description"
+        content="Learn about Stackly's history, mission, and the team bringing fresh groceries and friendly service to your neighborhood.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <script>if (localStorage.getItem('freshmart-theme') === 'light') document.body.classList.add('light-theme');</script>
+
+    <!-- ════════════════════════ PAGE LOADER ════════════════════════ -->
+    <div id="page-loader">
+        <div class="loader-content">
+            <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 60px; width: auto;">
+        </div>
+    </div>
+
+    <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- ════════════════════════ HEADER ════════════════════════ -->
+    <header class="headerWrap" id="main-header">
+        <div class="imgWrap">
+            <a href="./home2.html"><img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;"></a>
+        </div>
+        <div class="hamburger" id="hamburger-btn"><i class="fa-solid fa-bars"></i></div>
+        <nav class="linksWrap" id="nav-links">
+            <div class="topCloseBtn" id="close-btn"><i class="fa-solid fa-times"></i></div>
+            <ul>
+                <li class="dropdown" id="home-dropdown">
+                    <div class="dropdownHeader">
+                        <a href="javascript:void(0)" class="homePageLink" id="home-nav-link">Home</a>
+                        <button class="dropdownToggle" aria-label="Toggle dropdown" id="dropdown-toggle-btn"><i
+                                class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <ul class="dropdownMenu" id="dropdown-menu">
+                        <li><a href="./home1.html">Home Page 1</a></li>
+                        <li><a href="./home2.html">Home Page 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about.html" class="active-nav">About Us</a></li>
+                <li><a href="./product.html">Product</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./signup.html">Sign Up</a></li>
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./dashboard.html">Dashboard</a></li>
+                <li>
+                    <a href="./checkout.html" aria-label="Cart" class="cart-nav-icon">
+                        <i class="fa-solid fa-cart-arrow-down" style="color:rgb(116,192,252);"></i><sup class="global-cart-badge" style="display:none;">0</sup>
+                    </a>
+                </li>
+                <li class="theme-toggle-li">
+                    <button id="theme-toggle-btn" aria-label="Toggle Theme"><i class="fa-solid fa-sun"
+                            id="theme-icon"></i></button>
+                </li>
+            </ul>
+        </nav>
+        <div class="menuOverlay" id="menu-overlay"></div>
+    </header>
+
+    <main>
+
+        <!-- ══════════════════════════════════════════════════════════
+             SECTION 1 · HERO VIDEO CAROUSEL
+             ══════════════════════════════════════════════════════════ -->
+        <section class="abt-hero" aria-label="About page hero">
+
+            <!-- Two image slides (WebP) -->
+            <div class="abt-slides" id="abtSlides">
+                <div class="abt-slide active"
+                    style="background-image: url('../assets/Services/webp2.webp'); background-size: cover; background-position: center;">
+                    <!-- <img src="../assets/About/Team/5.webp" alt="Our stores"> -->
+                </div>
+                <div class="abt-slide"
+                    style="background-image: url('../assets/Services/webp3.webp'); background-size: cover; background-position: center;">
+                    <!-- <img src="../assets/About/Team/1.webp" alt="Fresh produce"> -->
+                </div>
+            </div>
+
+            <!-- Overlay -->
+            <div class="abt-overlay"></div>
+
+            <!-- Content -->
+            <div class="abt-hero-content">
+
+                <h1>Fresh Groceries &amp;<br><span class="abt-accent">Friendly Service</span></h1>
+                <p>Stackly has served our community for over two decades — bringing fresh produce, quality staples,
+                    and everyday value to families who trust us for their grocery needs.</p>
+                <div class="abt-hero-stats">
+                    <div class="abt-stat">
+                        <div class="abt-stat-num">21+</div>
+                        <div class="abt-stat-lbl">Years in Business</div>
+                    </div>
+                    <div class="abt-stat">
+                        <div class="abt-stat-num">50+</div>
+                        <div class="abt-stat-lbl">Stores</div>
+                    </div>
+                    <div class="abt-stat">
+                        <div class="abt-stat-num">100k+</div>
+                        <div class="abt-stat-lbl">Weekly Shoppers</div>
+                    </div>
+                    <div class="abt-stat">
+                        <div class="abt-stat-num">500+</div>
+                        <div class="abt-stat-lbl">Team Members</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide dots -->
+            <div class="abt-nav" aria-label="Slide navigation">
+                <button class="abt-dot active" data-i="0" aria-label="Slide 1"></button>
+                <button class="abt-dot" data-i="1" aria-label="Slide 2"></button>
+            </div>
+
+            <!-- Scroll cue -->
+            <div class="abt-scroll-cue" aria-hidden="true">
+                <span>Scroll</span>
+                <div class="abt-scroll-line"></div>
+            </div>
+
+        </section>
+
+        <!-- ══════════════════════════════════════════════════════════
+             SECTION 2 · HISTORY, BUILDING, VISION & MISSION
+             ══════════════════════════════════════════════════════════ -->
+        <section class="abt-history-section" aria-label="Company history and values">
+            <div class="container">
+
+                <!-- Section intro -->
+                <div class="fade-in">
+                    <div class="abt-sec-badge">Our Story</div>
+                    <h2 class="abt-sec-title">Two Decades of<br>Fresh &amp; Local</h2>
+                    <p class="abt-sec-sub">From a single neighborhood store to a trusted local chain, Stackly has
+                        grown by putting quality, freshness, and friendly service at the heart of everything we do.</p>
+                </div>
+
+                <!-- History + Images side by side -->
+                <div class="abt-history-split">
+
+                    <!-- Timeline -->
+                    <div class="abt-history-text fade-in">
+                        <h3>Our Origin &amp; Growth</h3>
+                        <p>Stackly was founded in 2003 by two local entrepreneurs who believed everyone deserved
+                            access to fresh, affordable groceries. Starting with one store and a small team, we focused
+                            on quality produce and friendly service.
+                        </p>
+                        <p>As word spread, we grew. By 2009 we had opened several more locations, and we kept expanding
+                            — always staying close to our roots: fresh food, fair prices, and a welcoming store.</p>
+
+                        <div class="abt-timeline">
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2003</div>
+                                <div class="abt-tl-body">
+                                    <h4>First Store Opens</h4>
+                                    <p>Stackly opens its first neighborhood grocery store.</p>
+                                </div>
+                            </div>
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2007</div>
+                                <div class="abt-tl-body">
+                                    <h4>Organic Section Launched</h4>
+                                    <p>We add a dedicated organic and natural foods section.</p>
+                                </div>
+                            </div>
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2011</div>
+                                <div class="abt-tl-body">
+                                    <h4>10 Stores</h4>
+                                    <p>We reach 10 locations across the region.</p>
+                                </div>
+                            </div>
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2016</div>
+                                <div class="abt-tl-body">
+                                    <h4>Online Shopping &amp; Delivery</h4>
+                                    <p>Launch of our website and home delivery service.</p>
+                                </div>
+                            </div>
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2021</div>
+                                <div class="abt-tl-body">
+                                    <h4>Click &amp; Collect</h4>
+                                    <p>Free pickup at store for online orders.</p>
+                                </div>
+                            </div>
+                            <div class="abt-tl-item fade-in">
+                                <div class="abt-tl-year">2024</div>
+                                <div class="abt-tl-body">
+                                    <h4>50+ Stores &amp; Growing</h4>
+                                    <p>Over 50 locations and 500+ team members serving our communities.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Two images stacked -->
+                    <div class="abt-history-imgs fade-in">
+                        <div class="abt-img-card">
+                            <img src="../assets/About/Team/2.webp" alt="Stackly store" loading="lazy">
+                            <div class="abt-img-caption"><i class="fa-solid fa-store"></i>&nbsp; Flagship Store</div>
+                            <a href="./error.html" class="abt-img-explore">Explore <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="abt-img-card">
+                            <img src="../assets/About/Team/4.webp" alt="Stackly produce section" loading="lazy">
+                            <div class="abt-img-caption"><i class="fa-solid fa-leaf"></i>&nbsp; Fresh Produce Section
+                            </div>
+                            <a href="./error.html" class="abt-img-explore">Explore <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                        <div class="abt-img-card">
+                            <img src="../assets/About/Team/8.webp" alt="Stackly quality check" loading="lazy">
+                            <div class="abt-img-caption"><i class="fa-solid fa-shield-halved"></i>&nbsp; Quality
+                                &amp; Freshness</div>
+                            <a href="./error.html" class="abt-img-explore">Explore <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                </div><!-- /split -->
+
+                <!-- Vision & Mission cards -->
+                <div class="abt-vm-row">
+                    <div class="abt-vm-card fade-in">
+                        <div class="abt-vm-icon"><i class="fa-solid fa-eye"></i></div>
+                        <h3>Our Vision</h3>
+                        <p>To be the neighborhood grocery store that families trust — where fresh, quality food is
+                            affordable and accessible, and every visit feels welcoming.</p>
+                        <div class="abt-vm-tag">Fresh. Local. Friendly.</div>
+                    </div>
+                    <div class="abt-vm-card fade-in">
+                        <div class="abt-vm-icon"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3>Our Mission</h3>
+                        <p>To bring the best in fresh produce, everyday staples, and friendly service to our communities
+                            —
+                            with fair prices, quality we stand behind, and a team that cares.</p>
+                        <div class="abt-vm-tag">Every Trip. Every Cart.</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <section class="abt-testimonials-section" aria-label="Customer testimonials">
+                <div class="container">
+                    <div class="abt-test-head fade-in">
+
+                        <br><br>
+                        <span class="abt-label">Customer Stories</span>
+                        <h2>Trust from the Community</h2>
+                    </div>
+
+                    <div class="abt-test-grid">
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>98% Satisfaction</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Same-Day Delivery</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Fresh Daily</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Click &amp; Collect</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Local Favorites</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>500+ Team Members</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>21+ Years</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Quality Assured
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>50+ Stores</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>98% Satisfaction</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Same-Day Delivery</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Fresh Daily</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Click &amp; Collect</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Local Favorites</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>500+ Team Members</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>21+ Years</div>
+                        <div class="abt-ticker-item"><span class="abt-ticker-dot"></span>Quality Assured
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+            </section>
+
+            <!-- ══════════════════════════════════════════════════════════
+             SECTION 4 · FOUNDERS & TEAM
+             ══════════════════════════════════════════════════════════ -->
+            <section class="abt-team-section" aria-label="Leadership and team">
+                <div class="container">
+
+                    <div class="fade-in">
+                        <div class="abt-sec-badge">Leadership</div>
+                        <h2 class="abt-sec-title">The People Behind<br>Stackly</h2>
+                        <p class="abt-sec-sub">Our founders set the philosophy. Our team delivers it every day, in every
+                            store and every cart.</p>
+                    </div>
+
+                    <!-- Three founders with images -->
+                    <div class="abt-founders-grid">
+
+                        <div class="abt-founder-card fade-in">
+                            <div class="abt-founder-img">
+                                <img src="../assets/team/samuel.webp" alt="Anas Khan — Co-Founder & CEO" loading="lazy">
+                                <div class="abt-founder-badge">
+                                    <h3>Anas Khan</h3>
+                                    <span>Co-Founder &amp; CEO</span>
+                                </div>
+                            </div>
+                            <div class="abt-founder-body">
+                                <p>Anas founded Stackly in 2003 with a simple goal: bring fresh, affordable food and
+                                    friendly service to every neighborhood we serve.
+                                </p>
+                                <div class="abt-founder-meta">
+                                    <span class="abt-f-tag">Retail &amp; Operations</span>
+                                    <span class="abt-f-tag">Quality Focus</span>
+                                    <span class="abt-f-tag">Community</span>
+                                </div>
+                                <div class="abt-founder-links">
+                                    <a href="./error.html" class="abt-f-link" aria-label="LinkedIn"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Email"><i
+                                            class="fa-solid fa-envelope"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Profile"><i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="abt-founder-card fade-in">
+                            <div class="abt-founder-img">
+                                <img src="../assets/team/nadia.webp" alt="Nadia Osei — Co-Founder & COO" loading="lazy">
+                                <div class="abt-founder-badge">
+                                    <h3>Nadia Osei</h3>
+                                    <span>Co-Founder &amp; COO</span>
+                                </div>
+                            </div>
+                            <div class="abt-founder-body">
+                                <p>Nadia leads operations and sourcing at Stackly. She ensures our supply chain, store
+                                    standards, and customer experience stay top-notch as we grow.</p>
+                                <div class="abt-founder-meta">
+                                    <span class="abt-f-tag">Operations</span>
+                                    <span class="abt-f-tag">Sourcing</span>
+                                    <span class="abt-f-tag">Customer Experience</span>
+                                </div>
+                                <div class="abt-founder-links">
+                                    <a href="./error.html" class="abt-f-link" aria-label="LinkedIn"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Email"><i
+                                            class="fa-solid fa-envelope"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Profile"><i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="abt-founder-card fade-in">
+                            <div class="abt-founder-img">
+                                <img src="../assets/team/jordan.webp"
+                                    alt="Jordan Kim — Co-Founder & Chief of Supply Chain" loading="lazy">
+                                <div class="abt-founder-badge">
+                                    <h3>Jordan Kim</h3>
+                                    <span>Co-Founder &amp; Chief of Supply Chain</span>
+                                </div>
+                            </div>
+                            <div class="abt-founder-body">
+                                <p>Jordan built our supplier network and logistics from the ground up. He focuses on
+                                    farm partnerships, sustainable sourcing, and getting the freshest products to our
+                                    shelves and your table.</p>
+                                <div class="abt-founder-meta">
+                                    <span class="abt-f-tag">Supply Chain</span>
+                                    <span class="abt-f-tag">Sustainability</span>
+                                    <span class="abt-f-tag">Farm Partnerships</span>
+                                </div>
+                                <div class="abt-founder-links">
+                                    <a href="./error.html" class="abt-f-link" aria-label="LinkedIn"><i
+                                            class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Email"><i
+                                            class="fa-solid fa-envelope"></i></a>
+                                    <a href="./error.html" class="abt-f-link" aria-label="Profile"><i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div><!-- /founders -->
+
+                    <!-- Team members — data only -->
+                    <div class="abt-team-divider fade-in">
+                        <h3>Our Extended Team</h3>
+                    </div>
+
+                    <div class="abt-team-grid">
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">RH</div>
+                            <div class="abt-member-name">Rachel Hammond</div>
+                            <div class="abt-member-role">Chief Operating Officer</div>
+                            <div class="abt-member-dept">Operations &amp; Strategy</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">KJ</div>
+                            <div class="abt-member-name">Kevin Johansson</div>
+                            <div class="abt-member-role">Head of Produce &amp; Fresh</div>
+                            <div class="abt-member-dept">Sourcing &amp; Quality</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">AP</div>
+                            <div class="abt-member-name">Amara Patel</div>
+                            <div class="abt-member-role">VP Retail</div>
+                            <div class="abt-member-dept">Store Operations</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">LW</div>
+                            <div class="abt-member-name">Lucas Wren</div>
+                            <div class="abt-member-role">E-Commerce &amp; Delivery</div>
+                            <div class="abt-member-dept">Online &amp; Fulfillment</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">ST</div>
+                            <div class="abt-member-name">Sofia Tanaka</div>
+                            <div class="abt-member-role">Customer Experience Director</div>
+                            <div class="abt-member-dept">Service &amp; Feedback</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">MB</div>
+                            <div class="abt-member-name">Marcus Bekele</div>
+                            <div class="abt-member-role">IT &amp; Digital</div>
+                            <div class="abt-member-dept">Systems &amp; Web</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">CL</div>
+                            <div class="abt-member-name">Claire Lefevre</div>
+                            <div class="abt-member-role">Marketing &amp; Communications</div>
+                            <div class="abt-member-dept">Brand &amp; Promotions</div>
+                        </div>
+
+                        <div class="abt-member fade-in">
+                            <div class="abt-member-av">NR</div>
+                            <div class="abt-member-name">Nathan Roy</div>
+                            <div class="abt-member-role">Quality &amp; Standards Manager</div>
+                            <div class="abt-member-dept">Freshness &amp; Safety</div>
+                        </div>
+
+                    </div><!-- /team-grid -->
+
+                </div>
+            </section>
+
+    </main>
+
+    <!-- ════════════════════════ FOOTER ════════════════════════ -->
+    <footer>
+        <div class="footerWrap container">
+            <div class="box">
+                <div class="logoContainer">
+                    <div class="logo"><img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;"></div>
+                </div>
+                <p class="footer-desc">Stackly is your neighborhood grocery — fresh produce, quality staples, and
+                    friendly service for every shopping trip.</p>
+            </div>
+            <div class="box">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./product.html">Contact</a></li>
+                    <li><a href="./blog.html">Blog</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="./product.html">Produce</a></li>
+                    <li><a href="./product.html">Dairy</a></li>
+                    <li><a href="./product.html">Pantry</a></li>
+                    <li><a href="./product.html">Frozen</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Contact</h4>
+                <ul class="contactInfo">
+                    <li><i class="fa-solid fa-location-dot"></i><span> 123 Main Street, Los Angeles, CA</span></li>
+                    <li><i class="fa-solid fa-phone"></i> +1 888 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@stackly.com</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Newsletter</h4>
+                <p>Subscribe for weekly deals and fresh tips.</p>
+                <form id="footer-newsletter-form" class="subscribe-form" novalidate>
+                    <input type="email" id="newsletter-email" name="email" placeholder="Your Email"
+                        autocomplete="email">
+                    <span id="newsletter-error"
+                        style="color:var(--error-color);font-size:0.8rem;display:block;margin-top:-5px;min-height:15px;"></span>
+                    <button type="submit" class="btn btn-primary full-width">Subscribe</button>
+                </form>
+                <div class="media">
+                    <a href="./error.html" class="socialLink" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Grocery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ════════════════════════ SCRIPTS ════════════════════════ -->
+    <script>
+        // ── Loader ──
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('page-loader');
+            if (!loader) return;
+            loader.style.opacity = '0';
+            setTimeout(() => { loader.style.display = 'none'; }, 300);
+        });
+
+        // ── Header / hamburger ──
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const navLinks = document.getElementById('nav-links');
+        const menuOverlay = document.getElementById('menu-overlay');
+        const dropToggle = document.getElementById('dropdown-toggle-btn');
+        const homeNavLink = document.getElementById('home-nav-link');
+        const dropMenu = document.getElementById('dropdown-menu');
+        const body = document.body;
+
+        const openMenu = () => { navLinks.classList.add('showMenu'); menuOverlay.style.display = 'block'; body.classList.add('menu-open'); };
+        const closeMenu = () => { navLinks.classList.remove('showMenu'); menuOverlay.style.display = 'none'; body.classList.remove('menu-open'); dropMenu.classList.remove('showDropdown'); };
+
+        hamburgerBtn.addEventListener('click', e => { e.stopPropagation(); openMenu(); });
+        closeBtn.addEventListener('click', closeMenu);
+        menuOverlay.addEventListener('click', closeMenu);
+        document.addEventListener('click', e => {
+            if (body.classList.contains('menu-open') && !navLinks.contains(e.target) && !hamburgerBtn.contains(e.target)) closeMenu();
+        });
+        dropToggle.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); });
+        homeNavLink.addEventListener('click', e => { if (window.innerWidth <= 768) { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); } });
+
+        // ── Theme toggle ──
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const themeIcon = document.getElementById('theme-icon');
+        if (localStorage.getItem('freshmart-theme') === 'light') { themeIcon.classList.replace('fa-sun', 'fa-moon'); }
+        themeBtn.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            const isLight = body.classList.contains('light-theme');
+            themeIcon.classList.replace(isLight ? 'fa-sun' : 'fa-moon', isLight ? 'fa-moon' : 'fa-sun');
+            localStorage.setItem('freshmart-theme', isLight ? 'light' : 'dark');
+        });
+
+        // ── Sticky header + scroll-to-top ──
+        const header = document.getElementById('main-header');
+        const scrollBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', () => {
+            if (header) header.classList.toggle('sticky', window.scrollY > 50);
+            if (scrollBtn) scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        if (scrollBtn) scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // ── Video hero carousel (4.5 s) ──
+        const abtSlides = document.querySelectorAll('.abt-slide');
+        const abtDots = document.querySelectorAll('.abt-dot');
+        let abtCurrent = 0;
+        let abtTimer = null;
+
+        function abtGoTo(n) {
+            abtSlides[abtCurrent].classList.remove('active');
+            const prevVid = abtSlides[abtCurrent].querySelector('video');
+            if (prevVid) prevVid.pause();
+            abtDots[abtCurrent].classList.remove('active');
+            abtCurrent = (n + abtSlides.length) % abtSlides.length;
+            abtSlides[abtCurrent].classList.add('active');
+            const nextVid = abtSlides[abtCurrent].querySelector('video');
+            if (nextVid) { nextVid.currentTime = 0; nextVid.play(); }
+            abtDots[abtCurrent].classList.add('active');
+        }
+        // Carousel works with img or video; no play/pause needed for img
+
+        function abtStartAuto() { abtTimer = setInterval(() => abtGoTo(abtCurrent + 1), 4500); }
+        function abtResetAuto() { clearInterval(abtTimer); abtStartAuto(); }
+
+        abtDots.forEach(d => d.addEventListener('click', () => { abtGoTo(+d.dataset.i); abtResetAuto(); }));
+        abtStartAuto();
+
+        // ── Fade-in observer ──
+        const fadeObs = new IntersectionObserver((entries, obs) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.fade-in').forEach(el => fadeObs.observe(el));
+
+        // ── Testimonial card scroll-in observer ──
+        const testObs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in-view'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.abt-test-card').forEach(c => testObs.observe(c));
+
+        // ── Footer newsletter ──
+        const newsletterForm = document.getElementById('footer-newsletter-form');
+        const newsletterEmail = document.getElementById('newsletter-email');
+        const newsletterError = document.getElementById('newsletter-error');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', e => {
+                e.preventDefault();
+                const email = newsletterEmail.value.trim();
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!email) { newsletterError.textContent = 'Please enter your email address.'; return; }
+                if (!emailRegex.test(email)) { newsletterError.textContent = 'Please enter a valid email address.'; return; }
+                newsletterError.textContent = '';
+                newsletterEmail.value = '';
+                window.location.href = './error.html';
+            });
+        }
+    </script>
+
+
+    <!-- Global Cart Badge Logic -->
+    <script>
+        function updateGlobalCartBadge() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('stackly-cart') || '[]');
+                let totalQty = 0;
+                cart.forEach(item => totalQty += (item.qty || 1));
+                const badges = document.querySelectorAll('.global-cart-badge');
+                badges.forEach(badge => {
+                    if (totalQty > 0) {
+                        badge.style.display = 'flex';
+                        badge.textContent = totalQty;
+                    } else {
+                        badge.style.display = 'none';
+                        badge.textContent = '';
+                    }
+                });
+            } catch(e) {}
+        }
+        updateGlobalCartBadge();
+        window.addEventListener('storage', updateGlobalCartBadge);
+    </script>
+</body>
+
+</html>

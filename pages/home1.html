@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page 1 | Stackly Grocery</title>
+    <meta name="description"
+        content="Stackly — weekly picks, fresh produce, dairy, bakery, and everyday essentials. Shop online or in store.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page 1 | Stackly Grocery</title>
+    <meta name="description"
+        content="Stackly — weekly picks, fresh produce, dairy, bakery, and everyday essentials. Shop online or in store.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/product.css">
+    <link rel="stylesheet" href="../css/home1.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <script>if (localStorage.getItem('freshmart-theme') === 'light') document.body.classList.add('light-theme');</script>
+
+    <div id="page-loader">
+        <div class="loader-content">
+            <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 60px; width: auto;">
+        </div>
+    </div>
+
+    <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <header class="headerWrap" id="main-header">
+        <div class="imgWrap">
+            <a href="./home1.html" class="logo-link"><img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;"></a>
+        </div>
+        <div class="hamburger" id="hamburger-btn"><i class="fa-solid fa-bars"></i></div>
+        <nav class="linksWrap" id="nav-links">
+            <div class="topCloseBtn" id="close-btn"><i class="fa-solid fa-times"></i></div>
+            <ul>
+                <li class="dropdown" id="home-dropdown">
+                    <div class="dropdownHeader">
+                        <a href="javascript:void(0)" class="homePageLink" id="home-nav-link">Home</a>
+                        <button class="dropdownToggle" aria-label="Toggle dropdown" id="dropdown-toggle-btn"><i
+                                class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <ul class="dropdownMenu" id="dropdown-menu">
+                        <li><a href="./home1.html">Home Page 1</a></li>
+                        <li><a href="./home2.html">Home Page 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./product.html">Product</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./signup.html">Sign Up</a></li>
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./dashboard.html">Dashboard</a></li>
+                <li>
+                    <a href="./checkout.html" aria-label="Cart" class="cart-nav-icon">
+                        <i class="fa-solid fa-cart-arrow-down" style="color:rgb(116,192,252);"></i><sup class="global-cart-badge" style="display:none;">0</sup>
+                    </a>
+                </li>
+                <li class="theme-toggle-li">
+                    <button id="theme-toggle-btn" aria-label="Toggle Theme"><i class="fa-solid fa-sun"
+                            id="theme-icon"></i></button>
+                </li>
+            </ul>
+        </nav>
+        <div class="menuOverlay" id="menu-overlay"></div>
+    </header>
+
+    <main class="home1-page">
+
+        <section class="hero-section home1-hero" aria-label="Hero">
+            <div class="video-bg-container">
+                <video autoplay muted loop playsinline class="hero-bg-img">
+                    <source src="../assets/hero/grocery-animation.mp4" type="video/mp4">
+                    <img src="../assets/Blog/hero.webp" alt="Fresh produce" class="hero-bg-img">
+                </video>
+            </div>
+            <div class="overlay-dark"></div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 data-aos="fade-up" data-aos-delay="100">Your Weekly Grocery Picks</h1>
+
+                    <p data-aos="fade-up" data-aos-delay="300">Curated fresh produce, dairy, bakery, and pantry staples — delivered to your door or ready for
+                        pickup. Quality you can trust, every time.</p>
+
+                </div>
+                <div class="hero-btns" data-aos="fade-up" data-aos-delay="500">
+                    <a href="./product.html" class="btn btn-primary">Shop All Groceries</a>
+                    <a href="./about.html" class="btn btn-outline">Our Story</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="partners-section" aria-label="Why choose us">
+            <div class="container center-aligned" data-aos="fade-up">
+                <h2>Why Shoppers Choose Stackly</h2>
+                <p style="max-width: 600px; margin: 0 auto 30px;">From farm-fresh produce to everyday staples, we bring
+                    quality and convenience to your table.</p>
+            </div>
+
+            <div class="slider-wrapper" data-aos="zoom-in">
+                <div class="text-slider">
+                    <span class="partner-name">Fresh</span>
+                    <span class="partner-name">Local</span>
+                    <span class="partner-name">Quality</span>
+                    <span class="partner-name">Delivery</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="featured-products-section" aria-label="Weekly picks">
+            <div class="container">
+                <div class="featured-header" data-aos="fade-up">
+                    <h1>This Week's Picks</h1>
+                    <p>Hand-picked favorites: fresh greens, dairy, eggs, bakery, and fruit. Perfect for family meals and
+                        everyday cooking.</p>
+                </div>
+
+
+                <div class="product-grid-layout grid-background home1-grid" data-aos="fade-up">
+
+
+                    <div class="pro-card style-1">
+                        <div class="pro-img-wrap">
+                            <img src="../assets/Home1/WEBP-home1.webp" alt="Organic Mixed Greens" loading="lazy">
+                        </div>
+                        <div class="pro-content">
+                            <span class="category-tag"><i class="fa-solid fa-leaf"></i> Produce</span>
+                            <h3>Organic Mixed Greens</h3>
+                            <p>Fresh, pre-washed organic salad mix — perfect for healthy meals and sides.</p>
+                            <div class="pro-bottom">
+                                <span class="price">₹4.99</span>
+                                <a href="./product.html" class="btn btn-sm btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pro-card style-2">
+                        <div class="pro-img-wrap">
+                            <img src="../assets/Products/milk.webp" alt="Fresh milk Gallon" loading="lazy">
+                        </div>
+                        <div class="pro-content">
+                            <span class="category-tag"><i class="fa-solid fa-bottle-droplet"></i> Dairy</span>
+                            <h3>Fresh Milk Gallon</h3>
+                            <p>Whole milk, locally sourced — great for the family. Also available in 2% and skim.</p>
+                            <div class="pro-bottom">
+                                <span class="price">₹3.49</span>
+                                <a href="./product.html" class="btn btn-sm btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pro-card style-3">
+                        <div class="pro-img-wrap">
+                            <img src="../assets/Products/eggs.webp" alt="Free-Range Eggs" loading="lazy">
+                        </div>
+                        <div class="pro-content">
+                            <span class="category-tag"><i class="fa-solid fa-egg"></i> Dairy</span>
+                            <h3>Free-Range Eggs (Dozen)</h3>
+                            <p>Farm-fresh free-range eggs — a breakfast staple the whole family loves.</p>
+                            <div class="pro-bottom">
+                                <span class="price">₹5.99</span>
+                                <a href="./product.html" class="btn btn-sm btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pro-card style-4">
+                        <div class="pro-img-wrap">
+                            <img src="../assets/Products/dairy-staples.webp" alt="Whole Grain Bread" loading="lazy">
+                        </div>
+                        <div class="pro-content">
+                            <span class="category-tag"><i class="fa-solid fa-bread-slice"></i> Bakery</span>
+                            <h3>Whole Grain Bread</h3>
+                            <p>Fresh-baked whole grain loaf — soft, nutritious, and perfect for sandwiches.</p>
+                            <div class="pro-bottom">
+                                <span class="price">₹2.99</span>
+                                <a href="./product.html" class="btn btn-sm btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pro-card style-5">
+                        <div class="pro-img-wrap">
+                            <img src="../assets/Products/fresh-produce.webp" alt="Organic Bananas" loading="lazy">
+                        </div>
+                        <div class="pro-content">
+                            <span class="category-tag"><i class="fa-solid fa-apple-whole"></i> Produce</span>
+                            <h3>Organic Bananas (Bunch)</h3>
+                            <p>Sweet, ripe organic bananas — ideal for snacking, smoothies, and baking.</p>
+                            <div class="pro-bottom">
+                                <span class="price">₹1.99</span>
+                                <a href="./product.html" class="btn btn-sm btn-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="stylish-data-grid" style="margin-top: 50px;" data-aos="zoom-in">
+                    <div class="data-card">
+                        <h3 class="stat-num">99%</h3>
+                        <p>Fresh Guarantee</p>
+                    </div>
+                    <div class="data-card">
+                        <h3 class="stat-num">2hr</h3>
+                        <p>Delivery Window</p>
+                    </div>
+                    <div class="data-card">
+                        <h3 class="stat-num">50+</h3>
+                        <p>Store Locations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footerWrap container">
+            <div class="box">
+                <div class="logoContainer">
+                    <div class="logo">
+                        <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;">
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    Stackly is your neighborhood grocery store — fresh produce, quality staples, and friendly service
+                    for every shopping trip.
+                </p>
+            </div>
+            <div class="box">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./product.html">Products</a></li>
+                    <li><a href="./blog.html">Blog</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="./product.html">Produce</a></li>
+                    <li><a href="./product.html">Dairy</a></li>
+                    <li><a href="./product.html">Pantry</a></li>
+                    <li><a href="./product.html">Frozen</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Contact</h4>
+                <ul class="contactInfo">
+                    <li><i class="fa-solid fa-location-dot"></i><span> 123 Main Street, Los Angeles, CA</span></li>
+                    <li><i class="fa-solid fa-phone"></i> +1 888 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@stackly.com</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Newsletter</h4>
+                <p>Subscribe for weekly deals and fresh tips.</p>
+                <form id="footer-newsletter-form" class="subscribe-form" novalidate>
+                    <input type="email" id="newsletter-email" name="email" placeholder="Your Email"
+                        autocomplete="email">
+                    <span id="newsletter-error"
+                        style="color: var(--error-color); font-size: 0.8rem; display: block; margin-top: -5px; min-height: 15px;"></span>
+                    <button type="submit" class="btn btn-primary full-width">Subscribe</button>
+                </form>
+                <div class="media">
+                    <a href="./error.html" class="socialLink" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Grocery. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        window.addEventListener('load', () => {
+            const l = document.getElementById('page-loader');
+            if (!l) return;
+            l.style.opacity = '0';
+            setTimeout(() => l.style.display = 'none', 300);
+        });
+
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const navLinks = document.getElementById('nav-links');
+        const menuOverlay = document.getElementById('menu-overlay');
+        const dropToggle = document.getElementById('dropdown-toggle-btn');
+        const homeNavLink = document.getElementById('home-nav-link');
+        const dropMenu = document.getElementById('dropdown-menu');
+        const body = document.body;
+
+        const openMenu = () => { navLinks.classList.add('showMenu'); menuOverlay.style.display = 'block'; body.classList.add('menu-open'); };
+        const closeMenu = () => { navLinks.classList.remove('showMenu'); menuOverlay.style.display = 'none'; body.classList.remove('menu-open'); dropMenu.classList.remove('showDropdown'); };
+
+        hamburgerBtn.addEventListener('click', e => { e.stopPropagation(); openMenu(); });
+        closeBtn.addEventListener('click', closeMenu);
+        menuOverlay.addEventListener('click', closeMenu);
+        dropToggle.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); });
+        if (homeNavLink) homeNavLink.addEventListener('click', e => { if (window.innerWidth <= 768) { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); } });
+
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const themeIcon = document.getElementById('theme-icon');
+        if (localStorage.getItem('freshmart-theme') === 'light') themeIcon.classList.replace('fa-sun', 'fa-moon');
+        themeBtn.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            const isLight = body.classList.contains('light-theme');
+            themeIcon.classList.replace(isLight ? 'fa-sun' : 'fa-moon', isLight ? 'fa-moon' : 'fa-sun');
+            localStorage.setItem('freshmart-theme', isLight ? 'light' : 'dark');
+        });
+
+        const mainHeader = document.getElementById('main-header');
+        const scrollBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', () => {
+            mainHeader.classList.toggle('sticky', window.scrollY > 50);
+            if (scrollBtn) scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        if (scrollBtn) scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        const emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const footerForm = document.getElementById('footer-newsletter-form');
+        const footerEmail = document.getElementById('newsletter-email');
+        const footerError = document.getElementById('newsletter-error');
+        if (footerForm) {
+            footerForm.addEventListener('submit', e => {
+                e.preventDefault();
+                const val = footerEmail.value.trim();
+                if (!val) { footerError.textContent = 'Please enter your email address.'; return; }
+                if (!emailRx.test(val)) { footerError.textContent = 'Please enter a valid email address.'; return; }
+                footerError.textContent = '';
+                footerEmail.value = '';
+                alert('Thanks for subscribing!');
+            });
+        }
+
+        const fadeObs = new IntersectionObserver((entries, obs) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.fade-in').forEach(el => fadeObs.observe(el));
+    </script>
+
+
+    <!-- Global Cart Badge Logic -->
+    <script>
+        function updateGlobalCartBadge() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('stackly-cart') || '[]');
+                let totalQty = 0;
+                cart.forEach(item => totalQty += (item.qty || 1));
+                const badges = document.querySelectorAll('.global-cart-badge');
+                badges.forEach(badge => {
+                    if (totalQty > 0) {
+                        badge.style.display = 'flex';
+                        badge.textContent = totalQty;
+                    } else {
+                        badge.style.display = 'none';
+                        badge.textContent = '';
+                    }
+                });
+            } catch(e) {}
+        }
+        updateGlobalCartBadge();
+        window.addEventListener('storage', updateGlobalCartBadge);
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            disable: 'mobile'
+        });
+    </script>
+</body>
+
+</html>

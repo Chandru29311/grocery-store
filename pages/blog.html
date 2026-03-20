@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly | Recipes & Tips</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/blog.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <script>
+        if (localStorage.getItem('freshmart-theme') === 'light') {
+            document.body.classList.add('light-theme');
+        }
+    </script>
+
+    <div id="page-loader">
+        <div class="loader-content">
+            <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo"
+                style="height: 60px; width: auto;">
+        </div>
+    </div>
+
+    <button id="scrollToTopBtn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <header class="headerWrap" id="main-header">
+        <div class="imgWrap">
+            <a href="./home2.html">
+                <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo"
+                    style="height: 40px; width: auto;">
+            </a>
+        </div>
+
+        <div class="hamburger" id="hamburger-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <nav class="linksWrap" id="nav-links">
+            <div class="topCloseBtn" id="close-btn">
+                <i class="fa-solid fa-times"></i>
+            </div>
+            <ul>
+                <li class="dropdown" id="home-dropdown">
+                    <div class="dropdownHeader">
+                        <a href="javascript:void(0)" class="homePageLink" id="home-nav-link">Home</a>
+                        <button class="dropdownToggle" aria-label="Toggle dropdown" id="dropdown-toggle-btn">
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    <ul class="dropdownMenu" id="dropdown-menu">
+                        <li><a href="./home1.html">Home Page 1</a></li>
+                        <li><a href="./home2.html">Home Page 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./product.html">Product</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./blog.html" style="color: var(--accent-blue);">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./signup.html">Sign Up</a></li>
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./dashboard.html">DashBoard</a></li>
+                <li>
+                    <a href="./checkout.html" aria-label="Cart" class="cart-nav-icon">
+                        <i class="fa-solid fa-cart-arrow-down" style="color: rgb(116, 192, 252);"></i><sup
+                            class="global-cart-badge" style="display:none;">0</sup>
+                    </a>
+                </li>
+                <li class="theme-toggle-li">
+                    <button id="theme-toggle-btn" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-sun" id="theme-icon"></i>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="menuOverlay" id="menu-overlay"></div>
+    </header>
+
+    <main class="blog-main">
+
+        <!-- Page Hero -->
+        <div class="blog-hero container fade-in">
+            <div class="hero-badge"><i class="fa-solid fa-leaf"></i> Recipes &amp; Tips</div>
+            <h1>Stackly Blog</h1>
+            <p>Recipes, meal ideas, grocery tips, and seasonal produce guides — everything you need for fresh, healthy
+                eating.</p>
+        </div>
+
+        <div class="blog-wrapper container">
+
+            <!-- ===== SIDEBAR (LEFT) ===== -->
+            <aside class="blog-sidebar">
+
+                <!-- Search -->
+                <div class="sidebar-widget search-widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <h3>Search</h3>
+                    </div>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass search-icon-inside"></i>
+                        <input type="text" id="blog-search" placeholder="Recipes, produce, tips...">
+                    </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="sidebar-widget categories-widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h3>Categories</h3>
+                    </div>
+                    <ul class="category-list" id="category-filters">
+                        <li class="active" data-filter="all">
+                            <span class="cat-name"><i class="fa-solid fa-border-all"></i> All Articles</span>
+                            <span class="cat-count">10</span>
+                        </li>
+                        <li data-filter="produce">
+                            <span class="cat-name"><i class="fa-solid fa-leaf"></i> Produce &amp; Fresh</span>
+                            <span class="cat-count">4</span>
+                        </li>
+                        <li data-filter="recipes">
+                            <span class="cat-name"><i class="fa-solid fa-utensils"></i> Recipes</span>
+                            <span class="cat-count">2</span>
+                        </li>
+                        <li data-filter="mealplanning">
+                            <span class="cat-name"><i class="fa-solid fa-calendar-days"></i> Meal Planning</span>
+                            <span class="cat-count">2</span>
+                        </li>
+                        <li data-filter="storage">
+                            <span class="cat-name"><i class="fa-solid fa-boxes-stacked"></i> Storage &amp; Tips</span>
+                            <span class="cat-count">2</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Trending -->
+                <div class="sidebar-widget trending-widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-fire"></i>
+                        <h3>Trending</h3>
+                    </div>
+                    <div class="trending-list">
+                        <a href="./error.html" class="trending-item">
+                            <span class="trend-num">01</span>
+                            <div class="trend-text">
+                                <h4>How to Pick and Store Fresh Berries for Longer Shelf Life</h4>
+                                <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+                            </div>
+                        </a>
+                        <a href="./error.html" class="trending-item">
+                            <span class="trend-num">02</span>
+                            <div class="trend-text">
+                                <h4>5 Budget-Friendly Grocery Shopping Tips for Families</h4>
+                                <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+                            </div>
+                        </a>
+                        <a href="./error.html" class="trending-item">
+                            <span class="trend-num">03</span>
+                            <div class="trend-text">
+                                <h4>Organic vs Conventional Produce: What You Need to Know</h4>
+                                <span><i class="fa-regular fa-clock"></i> 7 min read</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                <div class="sidebar-widget tags-widget">
+                    <div class="widget-header">
+                        <i class="fa-solid fa-hashtag"></i>
+                        <h3>Popular Tags</h3>
+                    </div>
+                    <ul class="tags-list">
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Organic</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Recipes</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>BudgetFriendly</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Seasonal</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>MealPrep</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Produce</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Dairy</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>Storage</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>FreshTips</a></li>
+                        <li><a href="./error.html"><span class="tag-hash">#</span>HealthyEats</a></li>
+                    </ul>
+                </div>
+
+            </aside>
+
+            <!-- ===== FEED (RIGHT) ===== -->
+            <section class="blog-feed">
+
+                <!-- Featured Article — Horizontal Split -->
+                <article class="featured-post post-item fade-in" data-category="produce">
+                    <div class="featured-img-side">
+                        <img src="../assets/Blog/hero.webp" alt="Fresh produce">
+                        <span class="cat-pill">Produce</span>
+                    </div>
+                    <div class="featured-content-side">
+                        <div class="article-meta">
+                            <span class="meta-tag featured-tag"><i class="fa-solid fa-star"></i> Featured</span>
+                            <span><i class="fa-regular fa-calendar"></i> Feb 20, 2026</span>
+                            <span><i class="fa-regular fa-clock"></i> 9 min</span>
+                        </div>
+                        <h2><a href="./error.html">The Complete Guide to Seasonal Produce: What to Buy and When</a></h2>
+                        <p>From spring asparagus to fall squash, learn which fruits and vegetables are at their peak
+                            each season — and how to get the best flavor and value at the grocery store.</p>
+                        <div class="featured-footer">
+                            <span class="author-tag"><i class="fa-regular fa-user"></i> Emma Chen</span>
+                            <a href="./error.html" class="read-btn">Read Article <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Section divider -->
+                <div class="feed-divider">
+                    <span>Latest Articles</span>
+                </div>
+
+                <!-- Article List -->
+                <div class="article-list" id="article-grid">
+
+                    <article class="post-card post-item fade-in" data-category="produce">
+                        <div class="card-img-col">
+                            <img src="../assets/Blog/webp.webp" alt="Fresh bananas">
+                            <span class="cat-pill">Produce</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> Feb 14, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min</span>
+                            </div>
+                            <h3><a href="./error.html">How to Pick and Store Fresh Berries for Longer Shelf Life</a>
+                            </h3>
+                            <p>Simple tips for choosing the ripest berries at the store and keeping them fresh in your
+                                fridge for up to a week.</p>
+                            <a href="./error.html" class="read-more">Read More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card post-item fade-in" data-category="produce">
+                        <div class="card-img-col">
+                            <img src="../assets/Products/berries.webp" alt="Berries">
+                            <span class="cat-pill">Produce</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> Feb 08, 2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 min</span>
+                            </div>
+                            <h3><a href="./error.html">Organic vs Conventional Produce: What You Need to Know</a></h3>
+                            <p>Understanding the difference between organic and conventional farming, plus when it's
+                                worth the extra cost.</p>
+                            <a href="./error.html" class="read-more">Read More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card post-item fade-in" data-category="recipes">
+                        <div class="card-img-col">
+                            <img src="../assets/Products/yogurt.webp" alt="Weekly Recipe" loading="lazy">
+                            <span class="cat-pill">Recipes</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="article-meta">
+                                <span class="cat">Recipes</span>
+                                <span><i class="fa-regular fa-calendar"></i> Oct 12, 2026</span>
+                            </div>
+                            <h3><a href="./error.html">5 Easy 15-Minute Meals with Pantry Essentials</a></h3>
+                            <p>Perfect for busy weeknights. Use basic staples like olive oil, pasta, and canned tomatoes
+                                to create restaurant-quality meals at home.</p>
+                            <a href="./error.html" class="read-more">Read More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card post-item fade-in" data-category="healthy">
+                        <div class="card-img-col">
+                            <img src="../assets/Products/greens.webp" alt="Green Salad" loading="lazy">
+                            <span class="cat-pill">Healthy Living</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="article-meta">
+                                <span class="cat">Healthy Living</span>
+                                <span><i class="fa-regular fa-calendar"></i> Oct 10, 2026</span>
+                            </div>
+                            <h3><a href="./error.html">Why Organic Mixed Greens are a Nutritional Powerhouse</a></h3>
+                            <p>Explore the health benefits of adding diverse leafy greens to your daily diet. High in
+                                fiber, vitamins, and antioxidants.</p>
+                            <a href="./error.html" class="read-more">Read More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="post-card post-item fade-in" data-category="guides">
+                        <div class="card-img-col">
+                            <img src="../assets/Products/fresh-produce.webp" alt="Grocery Shopping" loading="lazy">
+                            <span class="cat-pill">Shop Guides</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="article-meta">
+                                <span class="cat">Shop Guides</span>
+                                <span><i class="fa-regular fa-calendar"></i> Oct 08, 2026</span>
+                            </div>
+                            <h3><a href="./error.html">Mastering Your Weekly Grocery List for Better Value</a></h3>
+                            <p>Save money and reduce waste with our expert tips on planning your grocery trips and
+                                sticking to a budget-friendly list.</p>
+                            <a href="./error.html" class="read-more">Read More <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                </div><!-- article-list -->
+
+                <div class="no-results-msg" id="no-results" style="display: none;">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h3>No articles found</h3>
+                    <p>Try a different search term or select another category.</p>
+                </div>
+
+            </section>
+    </main>
+
+    <footer>
+        <div class="footerWrap container">
+            <div class="box">
+                <div class="logoContainer">
+                    <div class="logo">
+                        <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo"
+                            style="height: 40px; width: auto;">
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    Stackly is your neighborhood grocery store — fresh produce, quality staples, recipes, and friendly
+                    service.
+                </p>
+            </div>
+            <div class="box">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="./product.html">Produce</a></li>
+                    <li><a href="./product.html">Dairy</a></li>
+                    <li><a href="./product.html">Pantry</a></li>
+                    <li><a href="./product.html">Frozen</a></li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Contact</h4>
+                <ul class="contactInfo">
+                    <li><i class="fa-solid fa-location-dot"></i><span> 123 Main Street, Los Angeles, CA</span></li>
+                    <li><i class="fa-solid fa-phone"></i> +1 888 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@stackly.com</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h4>Newsletter</h4>
+                <p>Subscribe for weekly deals and fresh tips.</p>
+                <form id="footer-newsletter-form" class="subscribe-form" novalidate>
+                    <input type="email" id="newsletter-email" name="email" placeholder="Your Email"
+                        autocomplete="email">
+                    <span id="newsletter-error"
+                        style="color: var(--error-color); font-size: 0.8rem; display: block; margin-top: -5px; min-height: 15px;"></span>
+                    <button type="submit" class="btn btn-primary full-width">Subscribe</button>
+                </form>
+                <div class="media">
+                    <a href="./error.html" class="socialLink" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Grocery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- Loader ---
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('page-loader');
+            loader.style.opacity = '0';
+            setTimeout(() => { loader.style.display = 'none'; }, 300);
+        });
+
+        // --- Link Transitions ---
+
+
+        // --- Hamburger ---
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const navLinks = document.getElementById('nav-links');
+        const menuOverlay = document.getElementById('menu-overlay');
+        const dropdownToggleBtn = document.getElementById('dropdown-toggle-btn');
+        const homeNavLink = document.getElementById('home-nav-link');
+        const dropdownMenu = document.getElementById('dropdown-menu');
+        const body = document.body;
+        function openMenu() { navLinks.classList.add('showMenu'); menuOverlay.style.display = 'block'; body.classList.add('menu-open'); }
+        function closeMenu() { navLinks.classList.remove('showMenu'); menuOverlay.style.display = 'none'; body.classList.remove('menu-open'); dropdownMenu.classList.remove('showDropdown'); }
+        hamburgerBtn.addEventListener('click', (e) => { e.stopPropagation(); openMenu(); });
+        closeBtn.addEventListener('click', closeMenu);
+        menuOverlay.addEventListener('click', closeMenu);
+        document.addEventListener('click', (e) => { if (body.classList.contains('menu-open') && !navLinks.contains(e.target) && !hamburgerBtn.contains(e.target)) closeMenu(); });
+        dropdownToggleBtn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); dropdownMenu.classList.toggle('showDropdown'); });
+        homeNavLink.addEventListener('click', (e) => { if (window.innerWidth <= 768) { e.preventDefault(); e.stopPropagation(); dropdownMenu.classList.toggle('showDropdown'); } });
+
+        // --- Theme ---
+        const themeToggleBtn = document.getElementById('theme-toggle-btn');
+        const themeIcon = document.getElementById('theme-icon');
+        if (localStorage.getItem('freshmart-theme') === 'light') { themeIcon.classList.replace('fa-sun', 'fa-moon'); }
+        themeToggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+            if (document.body.classList.contains('light-theme')) { themeIcon.classList.replace('fa-sun', 'fa-moon'); localStorage.setItem('freshmart-theme', 'light'); }
+            else { themeIcon.classList.replace('fa-moon', 'fa-sun'); localStorage.setItem('freshmart-theme', 'dark'); }
+        });
+
+        // --- Sticky Header & Scroll To Top ---
+        const header = document.getElementById('main-header');
+        const scrollBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('sticky', window.scrollY > 50);
+            scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        scrollBtn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+        // --- Fade In ---
+        const fadeInObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.fade-in').forEach(el => fadeInObserver.observe(el));
+
+        // --- Blog Filter & Search ---
+        const searchInput = document.getElementById('blog-search');
+        const filterBtns = document.querySelectorAll('#category-filters li');
+        const postItems = document.querySelectorAll('.post-item');
+        const noResults = document.getElementById('no-results');
+
+        function filterPosts() {
+            const term = searchInput.value.toLowerCase();
+            const active = document.querySelector('#category-filters li.active').getAttribute('data-filter');
+            let count = 0;
+            postItems.forEach(post => {
+                const title = post.querySelector('h2, h3').innerText.toLowerCase();
+                const cat = post.getAttribute('data-category');
+                const show = title.includes(term) && (active === 'all' || active === cat);
+                post.style.display = show ? '' : 'none';
+                if (show) count++;
+            });
+            noResults.style.display = count === 0 ? 'block' : 'none';
+        }
+        searchInput.addEventListener('input', filterPosts);
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                filterPosts();
+            });
+        });
+
+        // --- Footer Newsletter ---
+        const footerForm = document.getElementById('footer-newsletter-form');
+        const newsletterEmail = document.getElementById('newsletter-email');
+        const newsletterError = document.getElementById('newsletter-error');
+        const isValidEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+        footerForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            newsletterError.innerText = '';
+            newsletterEmail.style.borderColor = '';
+            if (!newsletterEmail.value.trim()) { newsletterError.innerText = 'Email is required'; newsletterEmail.style.borderColor = 'var(--error-color)'; }
+            else if (!isValidEmail(newsletterEmail.value.trim())) { newsletterError.innerText = 'Enter a valid email address'; newsletterEmail.style.borderColor = 'var(--error-color)'; }
+            else { window.location.href = './error.html'; }
+        });
+    </script>
+
+    <!-- Global Cart Badge Logic -->
+    <script>
+        function updateGlobalCartBadge() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('stackly-cart') || '[]');
+                let totalQty = 0;
+                cart.forEach(item => totalQty += (item.qty || 1));
+                const badges = document.querySelectorAll('.global-cart-badge');
+                badges.forEach(badge => {
+                    if (totalQty > 0) {
+                        badge.style.display = 'flex';
+                        badge.textContent = totalQty;
+                    } else {
+                        badge.style.display = 'none';
+                        badge.textContent = '';
+                    }
+                });
+            } catch (e) { }
+        }
+        updateGlobalCartBadge();
+        window.addEventListener('storage', updateGlobalCartBadge);
+    </script>
+</body>
+
+</html>

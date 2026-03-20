@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page 2 | Stackly Grocery</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+    <meta name="description"
+        content="Stackly — fresh produce, quality groceries, home delivery, and friendly service for your everyday shopping.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home2.css">
+</head>
+
+<body>
+    <script>if (localStorage.getItem('freshmart-theme') === 'light') document.body.classList.add('light-theme');</script>
+
+    <div id="page-loader">
+        <div class="loader-content">
+            <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 60px; width: auto;">
+        </div>
+    </div>
+
+    <button id="scrollToTopBtn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <header class="headerWrap" id="main-header">
+        <div class="imgWrap">
+            <a href="./home2.html" aria-current="page"><img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;"></a>
+        </div>
+        <div class="hamburger" id="hamburger-btn"><i class="fa-solid fa-bars"></i></div>
+        <nav class="linksWrap" id="nav-links">
+            <div class="topCloseBtn" id="close-btn"><i class="fa-solid fa-times"></i></div>
+            <ul>
+                <li class="dropdown" id="home-dropdown">
+                    <div class="dropdownHeader">
+                        <a href="javascript:void(0)" class="homePageLink" id="home-nav-link">Home</a>
+                        <button class="dropdownToggle" aria-label="Toggle dropdown" id="dropdown-toggle-btn"><i
+                                class="fa-solid fa-chevron-down"></i></button>
+                    </div>
+                    <ul class="dropdownMenu" id="dropdown-menu">
+                        <li><a href="./home1.html">Home Page 1</a></li>
+                        <li><a href="./home2.html">Home Page 2</a></li>
+                    </ul>
+                </li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./product.html">Product</a></li>
+                <li><a href="./services.html">Services</a></li>
+                <li><a href="./blog.html">Blog</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li><a href="./signup.html">Sign Up</a></li>
+                <li><a href="./login.html">Login</a></li>
+                <li><a href="./dashboard.html">Dashboard</a></li>
+                <li>
+                    <a href="./checkout.html" aria-label="Cart" class="cart-nav-icon">
+                        <i class="fa-solid fa-cart-arrow-down" style="color:rgb(116,192,252);"></i><sup class="global-cart-badge" style="display:none;">0</sup>
+                    </a>
+                </li>
+                <li class="theme-toggle-li">
+                    <button id="theme-toggle-btn" aria-label="Toggle Theme"><i class="fa-solid fa-sun"
+                            id="theme-icon"></i></button>
+                </li>
+            </ul>
+        </nav>
+        <div class="menuOverlay" id="menu-overlay"></div>
+    </header>
+
+    <main>
+
+        <section class="h2-hero" aria-label="Hero">
+
+            <div class="h2-hero-video" id="heroBgVideo">
+                <video autoplay muted loop playsinline class="h2-hero-bg-img">
+                    <source src="../assets/hero/grocery-animation-3.mp4" type="video/mp4">
+                    <img src="../assets/hero/hero-h2-bg.webp" alt="Grocery store produce" class="h2-hero-bg-img">
+                </video>
+            </div>
+            <div class="h2-hero-veil"></div>
+
+            <div class="h2-carousel-wrap" id="h2Carousel">
+
+                <div class="h2-slide active" id="h2Slide0">
+                    <h1>Fresh Groceries<br>That <span class="h2-slide-acc">Nourish Your Family</span></h1>
+                    <p>We bring you the freshest produce, quality staples, and everyday essentials — from farm to table,
+                        with delivery to your door or pickup at your local store.</p>
+                    <a href="./product.html" class="h2-slide-btn">Shop Groceries</a>
+                </div>
+
+                <div class="h2-slide" id="h2Slide1">
+                    <h2>Trusted by <span class="h2-slide-acc">Thousands</span><br>Every Day</h2>
+                    <p>From busy families to meal planners and home cooks, Stackly delivers fresh, affordable groceries
+                        with friendly service and convenient delivery or in-store pickup.</p>
+                    <a href="./about.html" class="h2-slide-btn">Our Story</a>
+                </div>
+
+                <div class="h2-slide" id="h2Slide2">
+                    <h2>Need Help <span class="h2-slide-acc">Choosing?</span><br>We're Here for You</h2>
+                    <p>Our team can help you find the right products, plan meals, or arrange delivery — just ask in
+                        store
+                        or get in touch online.</p>
+                    <a href="./contact.html" class="h2-slide-btn">Contact Us</a>
+                </div>
+
+            </div>
+
+            <div class="h2-hero-dots" aria-label="Slide navigation">
+                <button class="h2-hero-dot active" data-i="0" aria-label="Slide 1"></button>
+                <button class="h2-hero-dot" data-i="1" aria-label="Slide 2"></button>
+                <button class="h2-hero-dot" data-i="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="h2-scroll-cue" aria-hidden="true">
+                <span>Scroll</span>
+                <div class="h2-scroll-line"></div>
+            </div>
+
+        </section>
+
+        <section class="h2-gallery-section" aria-label="Product gallery and data">
+            <div class="container">
+
+                <div class="h2-fade">
+                    <div class="h2-sec-label">What We Offer</div>
+                    <h2 class="h2-sec-title">Fresh Quality<br>Every Day</h2>
+                </div>
+
+                <div class="h2-gallery-grid">
+
+                    <div class="h2-media-cluster h2-fade">
+
+                        <div class="h2-media-item">
+                            <img src="../assets/Products/fresh-produce.webp" alt="Fresh produce" loading="lazy">
+                            <div class="h2-media-label"><i class="fa-solid fa-leaf"></i>&nbsp; Fresh Produce
+                            </div>
+                        </div>
+
+                        <div class="h2-media-item">
+                            <img src="../assets/Products/dairy-staples.webp" alt="Dairy and staples" loading="lazy">
+                            <div class="h2-media-label"><i class="fa-solid fa-basket-shopping"></i>&nbsp; Dairy &
+                                Staples</div>
+                        </div>
+
+                        <div class="h2-media-item">
+                            <img src="../assets/gallery/store-action.webp" alt="Store in action" loading="lazy">
+                            <a href="./error.html" class="h2-play-badge" aria-label="Watch video"><i
+                                    class="fa-solid fa-play"></i></a>
+                            <div class="h2-media-label">Stackly in Action</div>
+                        </div>
+
+                    </div>
+
+                    <div class="h2-data-panel h2-fade">
+                        <div class="h2-data-intro">
+                            <h3 class="h2-sec-title">Why Shoppers Choose Stackly</h3>
+                            <p class="h2-sec-sub">From farm-fresh produce to everyday staples, every Stackly product
+                                is chosen for quality, value, and freshness.</p>
+                        </div>
+
+                        <div class="h2-stats-row">
+                            <div class="h2-stat-box">
+                                <div class="h2-stat-val">98%</div>
+                                <div class="h2-stat-name">Shopper Satisfaction</div>
+                            </div>
+                            <div class="h2-stat-box">
+                                <div class="h2-stat-val">2hr</div>
+                                <div class="h2-stat-name">Delivery Window</div>
+                            </div>
+                            <div class="h2-stat-box">
+                                <div class="h2-stat-val">100%</div>
+                                <div class="h2-stat-name">Fresh Guarantee</div>
+                            </div>
+                            <div class="h2-stat-box">
+                                <div class="h2-stat-val">21+</div>
+                                <div class="h2-stat-name">Years in Business</div>
+                            </div>
+                        </div>
+
+                        <div class="h2-feat-list">
+                            <div class="h2-feat-item">
+                                <div class="h2-feat-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                                <div class="h2-feat-text">
+                                    <strong>Same-Day & Scheduled Delivery</strong>
+                                    <span>Order online and get groceries delivered to your door — same day or at a time
+                                        that suits you.</span>
+                                </div>
+                            </div>
+                            <div class="h2-feat-item">
+                                <div class="h2-feat-icon"><i class="fa-solid fa-store"></i></div>
+                                <div class="h2-feat-text">
+                                    <strong>Click & Collect Pickup</strong>
+                                    <span>Order online and pick up at your local Stackly — free and convenient.</span>
+                                </div>
+                            </div>
+                            <div class="h2-feat-item">
+                                <div class="h2-feat-icon"><i class="fa-solid fa-leaf"></i></div>
+                                <div class="h2-feat-text">
+                                    <strong>Fresh & Quality Assured</strong>
+                                    <span>We work with trusted suppliers and check quality every day so you get the
+                                        best.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="./product.html" class="h2-gallery-cta">
+                            Shop All Groceries <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="h2-picks-section" aria-label="Today's fresh picks">
+            <div class="container">
+                <div class="h2-fade">
+                    <div class="h2-sec-label">Today's Fresh Picks</div>
+                    <h2 class="h2-sec-title">Hand-Selected for You</h2>
+                    <p class="h2-sec-sub">Different from our weekly picks — seasonal berries, artisan dairy, pantry
+                        staples, and more. Updated daily.</p>
+                </div>
+                <div class="h2-picks-grid h2-fade">
+                    <div class="h2-pick-card">
+                        <div class="h2-pick-img"><img src="../assets/Products/berries.webp" alt="Seasonal Berries"
+                                loading="lazy"></div>
+                        <div class="h2-pick-body">
+                            <span class="h2-pick-cat">Produce</span>
+                            <h3>Seasonal Berries</h3>
+                            <p>Fresh strawberries, blueberries, and raspberries — perfect for breakfast and snacks.</p>
+                            <span class="h2-pick-price">₹5.99</span>
+                        </div>
+                    </div>
+                    <div class="h2-pick-card">
+                        <div class="h2-pick-img"><img src="../assets/Products/yogurt.webp" alt="Greek Yogurt"
+                                loading="lazy"></div>
+                        <div class="h2-pick-body">
+                            <span class="h2-pick-cat">Dairy</span>
+                            <h3>Greek Yogurt</h3>
+                            <p>Creamy, high-protein Greek yogurt — plain or honey. Great for parfaits and smoothies.</p>
+                            <span class="h2-pick-price">₹3.99</span>
+                        </div>
+                    </div>
+                    <div class="h2-pick-card">
+                        <div class="h2-pick-img"><img src="../assets/Products/olive-oil.webp"
+                                alt="Extra Virgin Olive Oil" loading="lazy"></div>
+                        <div class="h2-pick-body">
+                            <span class="h2-pick-cat">Pantry</span>
+                            <h3>Extra Virgin Olive Oil</h3>
+                            <p>Cold-pressed EVOO for dressings, cooking, and dipping. Imported, premium quality.</p>
+                            <span class="h2-pick-price">₹12.99</span>
+                        </div>
+                    </div>
+                    <div class="h2-pick-card">
+                        <div class="h2-pick-img"><img src="../assets/Products/honey.webp" alt="Local Honey"
+                                loading="lazy"></div>
+                        <div class="h2-pick-body">
+                            <span class="h2-pick-cat">Pantry</span>
+                            <h3>Local Honey</h3>
+                            <p>Raw, unfiltered local honey — ideal for tea, baking, and natural sweetness.</p>
+                            <span class="h2-pick-price">₹8.49</span>
+                        </div>
+                    </div>
+                    <div class="h2-pick-card">
+                        <div class="h2-pick-img"><img src="../assets/Products/cheese.webp" alt="Artisan Cheese"
+                                loading="lazy"></div>
+                        <div class="h2-pick-body">
+                            <span class="h2-pick-cat">Dairy</span>
+                            <h3>Artisan Cheese</h3>
+                            <p>Aged cheddar, brie, and goat cheese — perfect for boards and cooking.</p>
+                            <span class="h2-pick-price">₹6.99</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="h2-fade" style="text-align: center; margin-top: 2rem;">
+                    <a href="./product.html" class="h2-gallery-cta">Shop All Products <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="h2-senior-section" aria-label="Organic and special diets">
+
+            <div class="h2-senior-video-wrap">
+                <img src="../assets/hero/hero-main.webp" alt="" class="h2-senior-bg-img">
+            </div>
+            <div class="h2-senior-veil"></div>
+
+            <div class="container">
+                <div class="h2-senior-content h2-fade">
+                    <div class="h2-sec-label">Organic & Special Diets</div>
+                    <h2 class="h2-sec-title" style="color:#fff;">Quality Groceries<br>For Every Lifestyle</h2>
+                    <p class="h2-sec-sub" style="color:#cbd5e1;max-width:100%;">From organic produce to gluten-free,
+                        vegan, and allergy-friendly options — we stock a wide range so everyone can shop with
+                        confidence.</p>
+
+                    <div class="h2-senior-points">
+                        <div class="h2-senior-point">
+                            <i class="fa-solid fa-leaf"></i>
+                            Organic fruits and vegetables — certified and locally sourced where possible
+                        </div>
+                        <div class="h2-senior-point">
+                            <i class="fa-solid fa-tags"></i>
+                            Clear labels for dietary needs — gluten-free, vegan, nut-free, and more
+                        </div>
+                        <div class="h2-senior-point">
+                            <i class="fa-solid fa-heart"></i>
+                            Health-conscious choices for every diet and preference
+                        </div>
+                        <div class="h2-senior-point">
+                            <i class="fa-solid fa-recycle"></i>
+                            Sustainable packaging and reduced waste where we can
+                        </div>
+                        <div class="h2-senior-point">
+                            <i class="fa-solid fa-phone"></i>
+                            Customer service ready to help with product questions and orders
+                        </div>
+                    </div>
+
+                    <a href="./product.html" class="h2-senior-cta">
+                        Shop Organic & More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="h2-advisor-section" aria-label="Store team">
+
+            <div class="h2-advisor-bg">
+                <img src="../assets/gallery/store-action.webp" alt=""
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+            </div>
+            <div class="h2-advisor-veil"></div>
+
+            <div class="container h2-advisor-inner">
+                <div class="h2-advisor-head h2-fade">
+                    <div class="h2-sec-label" style="color:#0369a1;border-color:#0369a1;">Meet Our Team</div>
+                    <h2 class="h2-sec-title" style="color:#0f172a;">Friendly Experts<br>Here to Help
+                    </h2>
+                    <p class="h2-sec-sub" style="color:#475569;">Our store managers and staff bring years of experience
+                        in fresh produce, quality sourcing, and customer service — helping you find the best value and
+                        taste.</p>
+                </div>
+
+                <div class="h2-advisor-grid">
+
+                    <div class="h2-advisor-card h2-fade">
+                        <div class="h2-advisor-img" style="height:360px;">
+                            <img src="../assets/team/samuel.webp" alt="Samuel Okafor" loading="lazy">
+                        </div>
+                        <div class="h2-advisor-body">
+                            <div class="h2-advisor-role">Produce & Fresh Manager</div>
+                            <h3>Samuel Okafor</h3>
+                            <div class="h2-advisor-specs">
+                                <span class="h2-spec-tag">15 Yrs Experience</span>
+                                <span class="h2-spec-tag">Fresh Sourcing</span>
+                                <span class="h2-spec-tag">Quality First</span>
+                            </div>
+                            <p>Samuel leads our fresh produce department and works with local farms to bring you the
+                                best seasonal fruits and vegetables — with a focus on quality, value, and freshness.</p>
+                            <a href="./contact.html" class="h2-advisor-cta">Get in Touch</a>
+                        </div>
+                    </div>
+
+                    <div class="h2-advisor-card h2-fade">
+                        <div class="h2-advisor-img" style="height:360px;">
+                            <img src="../assets/team/priya.webp" alt="Priya Iyer" loading="lazy">
+                        </div>
+                        <div class="h2-advisor-body">
+                            <div class="h2-advisor-role">Customer Experience Lead</div>
+                            <h3>Priya Iyer</h3>
+                            <div class="h2-advisor-specs">
+                                <span class="h2-spec-tag">12 Yrs Experience</span>
+                                <span class="h2-spec-tag">Delivery & Pickup</span>
+                                <span class="h2-spec-tag">Meal Ideas</span>
+                            </div>
+                            <p>Priya helps customers with online orders, delivery scheduling, and meal planning — making
+                                grocery shopping easy and convenient for busy families.</p>
+                            <a href="./contact.html" class="h2-advisor-cta">Get in Touch</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="h2-newsletter-section" aria-label="Newsletter signup">
+            <div class="h2-nl-blob"></div>
+            <div class="h2-nl-blob"></div>
+
+            <div class="container">
+                <div class="h2-nl-inner h2-fade">
+                    <h2>Stay in the Loop<br>With Fresh Deals</h2>
+                    <p>Join thousands of shoppers receiving weekly flyers, new product alerts, seasonal recipes, and
+                        exclusive Stackly offers.</p>
+
+                    <form class="h2-nl-form" id="h2NlForm" novalidate>
+                        <div class="h2-nl-field-wrap">
+                            <div class="h2-nl-input-row" id="h2NlInputRow">
+                                <input type="email" id="h2NlEmail" name="email"
+                                    placeholder="Enter your email for weekly deals" autocomplete="email"
+                                    maxlength="100">
+                                <button type="submit" class="h2-nl-submit">Subscribe</button>
+                            </div>
+                            <div class="h2-nl-error" id="h2NlError" aria-live="polite"></div>
+                        </div>
+                        <div class="h2-nl-success" id="h2NlSuccess" role="status">
+                            You're subscribed! Check your inbox for a confirmation email.
+                        </div>
+                    </form>
+
+                    <div class="h2-nl-trust">
+                        <div class="h2-trust-item">No spam, ever</div>
+                        <div class="h2-trust-item">Weekly deals only</div>
+                        <div class="h2-trust-item">Unsubscribe anytime</div>
+                        <div class="h2-trust-item">Thousands of happy shoppers</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="h2-hours-section" aria-label="Shop hours">
+            <div class="container">
+
+                <div class="h2-hours-head h2-fade">
+                    <div class="h2-sec-label">Store Hours &amp; Online</div>
+                    <h2 class="h2-sec-title">When Can You Shop?</h2>
+                    <p class="h2-sec-sub" style="margin:0 auto;">Our stores are open daily, and our online store never
+                        closes — browse and order groceries anytime for delivery or pickup.</p>
+                </div>
+
+                <div class="h2-hours-grid h2-fade">
+
+                    <div class="h2-shop-card h2-shop-offline">
+                        <div class="h2-shop-card-head">
+                            <div class="h2-shop-icon"><i class="fa-solid fa-store"></i></div>
+                            <div>
+                                <h3>In-Store Shopping</h3>
+                                <span>Your Local Stackly</span>
+                            </div>
+                        </div>
+                        <div class="h2-shop-body">
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Monday – Friday</span>
+                                <span class="h2-hour-time">07:00 – 22:00</span>
+                            </div>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Saturday</span>
+                                <span class="h2-hour-time">08:00 – 21:00</span>
+                            </div>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Sunday</span>
+                                <span class="h2-hour-time">09:00 – 20:00</span>
+                            </div>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Public Holidays</span>
+                                <span class="h2-hour-time">Reduced hours</span>
+                            </div>
+                            <div class="h2-hour-row" style="margin-top:8px;">
+                                <span class="h2-hour-day" style="font-size:.8rem;color:#64748b;">Customer
+                                    Service</span>
+                                <span style="font-size:.8rem;color:var(--accent-blue);font-weight:700;">Store
+                                    hours</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="h2-shop-card h2-shop-online">
+                        <div class="h2-shop-card-head">
+                            <div class="h2-shop-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                            <div>
+                                <h3>Online Groceries</h3>
+                                <span>Shop from anywhere, anytime</span>
+                            </div>
+                        </div>
+                        <div class="h2-shop-body">
+                            <div class="h2-always-badge">
+                                <span class="h2-always-dot"></span>
+                                Always Open — 365 Days a Year
+                            </div>
+                            <p class="h2-online-note">Browse our full range of fresh produce, dairy, pantry staples, and
+                                more. Place orders for delivery or pickup — from your phone or computer, any time.</p>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Delivery</span>
+                                <span class="h2-hour-time" style="color:#fff;">Same day or scheduled</span>
+                            </div>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Click &amp; Collect</span>
+                                <span class="h2-hour-time" style="color:#fff;">Free pickup at store</span>
+                            </div>
+                            <div class="h2-hour-row">
+                                <span class="h2-hour-day">Support</span>
+                                <span style="color:#4ade80;font-weight:700;font-size:.85rem;">08:00 – 22:00</span>
+                            </div>
+                            <br>
+                            <a href="./product.html" class="h2-online-cta">
+                                Shop Now <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footerWrap container">
+            <div class="box">
+                <div class="logoContainer">
+                    <div class="logo">
+                        <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;">
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    Stackly is your neighborhood grocery store — fresh produce, quality staples, and friendly service
+                    for every shopping trip.
+                </p>
+            </div>
+
+            <div class="box">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services</a></li>
+                    <li><a href="./product.html">Products</a></li>
+                    <li><a href="./blog.html">Blog</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="./product.html">Produce</a></li>
+                    <li><a href="./product.html">Dairy</a></li>
+                    <li><a href="./product.html">Pantry</a></li>
+                    <li><a href="./product.html">Frozen</a></li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h4>Contact</h4>
+                <ul class="contactInfo">
+                    <li><i class="fa-solid fa-location-dot"></i><span> 123 Main Street, Los Angeles, CA</span></li>
+                    <li><i class="fa-solid fa-phone"></i> +1 888 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@stackly.com</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h4>Newsletter</h4>
+                <p>Subscribe for weekly deals and fresh tips.</p>
+                <form id="footer-newsletter-form" class="subscribe-form" novalidate>
+                    <input type="email" id="newsletter-email" name="email" placeholder="Your Email"
+                        autocomplete="email">
+                    <span id="newsletter-error"
+                        style="color: var(--error-color); font-size: 0.8rem; display: block; margin-top: -5px; min-height: 15px;"></span>
+                    <button type="submit" class="btn btn-primary full-width">Subscribe</button>
+                </form>
+                <div class="media">
+                    <a href="./error.html" class="socialLink" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="WhatsApp"><i
+                            class="fa-brands fa-whatsapp"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="./error.html" class="socialLink" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Grocery. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ── Loader ──
+        window.addEventListener('load', () => {
+            const l = document.getElementById('page-loader');
+            if (!l) return;
+            l.style.opacity = '0';
+            setTimeout(() => l.style.display = 'none', 300);
+        });
+
+        // ── Header / hamburger / dropdown ──
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const closeBtn = document.getElementById('close-btn');
+        const navLinks = document.getElementById('nav-links');
+        const menuOverlay = document.getElementById('menu-overlay');
+        const dropToggle = document.getElementById('dropdown-toggle-btn');
+        const homeNavLink = document.getElementById('home-nav-link');
+        const dropMenu = document.getElementById('dropdown-menu');
+        const body = document.body;
+
+        const openMenu = () => { navLinks.classList.add('showMenu'); menuOverlay.style.display = 'block'; body.classList.add('menu-open'); };
+        const closeMenu = () => { navLinks.classList.remove('showMenu'); menuOverlay.style.display = 'none'; body.classList.remove('menu-open'); dropMenu.classList.remove('showDropdown'); };
+
+        hamburgerBtn.addEventListener('click', e => { e.stopPropagation(); openMenu(); });
+        closeBtn.addEventListener('click', closeMenu);
+        menuOverlay.addEventListener('click', closeMenu);
+        document.addEventListener('click', e => { if (body.classList.contains('menu-open') && !navLinks.contains(e.target) && !hamburgerBtn.contains(e.target)) closeMenu(); });
+        dropToggle.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); });
+        homeNavLink.addEventListener('click', e => { if (window.innerWidth <= 768) { e.preventDefault(); e.stopPropagation(); dropMenu.classList.toggle('showDropdown'); } });
+
+        // ── Theme ──
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const themeIcon = document.getElementById('theme-icon');
+        if (localStorage.getItem('freshmart-theme') === 'light') themeIcon.classList.replace('fa-sun', 'fa-moon');
+        themeBtn.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            const isLight = body.classList.contains('light-theme');
+            themeIcon.classList.replace(isLight ? 'fa-sun' : 'fa-moon', isLight ? 'fa-moon' : 'fa-sun');
+            localStorage.setItem('freshmart-theme', isLight ? 'light' : 'dark');
+        });
+
+        // ── Sticky header + scroll-to-top ──
+        const mainHeader = document.getElementById('main-header');
+        const scrollBtn = document.getElementById('scrollToTopBtn');
+        window.addEventListener('scroll', () => {
+            mainHeader.classList.toggle('sticky', window.scrollY > 50);
+            if (scrollBtn) scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        if (scrollBtn) scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // ── Hero Text Carousel (3 sec) ──
+        const h2Slides = document.querySelectorAll('.h2-slide');
+        const h2Dots = document.querySelectorAll('.h2-hero-dot');
+        const h2Bar = document.getElementById('h2CarouselBar');
+        let h2Current = 0;
+        let h2Timer = null;
+
+        function h2GoTo(n) {
+            h2Slides[h2Current].classList.remove('active');
+            h2Dots[h2Current].classList.remove('active');
+            h2Current = (n + h2Slides.length) % h2Slides.length;
+            h2Slides[h2Current].classList.add('active');
+            h2Dots[h2Current].classList.add('active');
+            // Reset progress bar
+            if (h2Bar) { h2Bar.style.transition = 'none'; h2Bar.style.width = '0%'; setTimeout(() => { h2Bar.style.transition = 'width 3s linear'; h2Bar.style.width = '100%'; }, 30); }
+        }
+
+        function h2StartAuto() { h2Timer = setInterval(() => h2GoTo(h2Current + 1), 3000); }
+        function h2ResetAuto() { clearInterval(h2Timer); h2StartAuto(); }
+
+        h2Dots.forEach(d => d.addEventListener('click', () => { h2GoTo(+d.dataset.i); h2ResetAuto(); }));
+        // Kick off bar immediately
+        if (h2Bar) { h2Bar.style.transition = 'width 3s linear'; h2Bar.style.width = '100%'; }
+        h2StartAuto();
+
+        // ── Newsletter validation ──
+        const h2NlForm = document.getElementById('h2NlForm');
+        const h2NlEmail = document.getElementById('h2NlEmail');
+        const h2NlError = document.getElementById('h2NlError');
+        const h2NlSuccess = document.getElementById('h2NlSuccess');
+        const h2NlRow = document.getElementById('h2NlInputRow');
+
+        const emailRx = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        function h2Validate(val) {
+            if (!val) return 'Please enter your email address.';
+            if (val.length < 6) return 'Email is too short.';
+            if (!emailRx.test(val)) return 'Please enter a valid email address (e.g. name@domain.com).';
+            if (val.includes('..')) return 'Email cannot contain consecutive dots.';
+            if (val.startsWith('.') || val.endsWith('.')) return 'Email cannot start or end with a dot.';
+            const [, domain] = val.split('@');
+            if (!domain || !domain.includes('.')) return 'Please include a valid domain (e.g. @gmail.com).';
+            return null;
+        }
+
+        h2NlEmail.addEventListener('input', () => {
+            const err = h2Validate(h2NlEmail.value.trim());
+            h2NlError.textContent = err || '';
+            h2NlRow.style.borderColor = err ? '#ef4444' : '';
+        });
+
+        h2NlForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const val = h2NlEmail.value.trim();
+            const err = h2Validate(val);
+            if (err) {
+                h2NlError.textContent = err;
+                h2NlRow.style.borderColor = '#ef4444';
+                h2NlRow.style.boxShadow = '0 0 0 3px rgba(239,68,68,.12)';
+                h2NlEmail.focus();
+                return;
+            }
+            // Success
+            h2NlError.textContent = '';
+            h2NlRow.style.display = 'none';
+            h2NlSuccess.classList.add('show');
+        });
+
+        // ── Footer newsletter ──
+        const footerForm = document.getElementById('footer-newsletter-form');
+        const footerEmail = document.getElementById('newsletter-email');
+        const footerError = document.getElementById('newsletter-error');
+        if (footerForm) {
+            footerForm.addEventListener('submit', e => {
+                e.preventDefault();
+                const val = footerEmail.value.trim();
+                if (!val) { footerError.textContent = 'Please enter your email address.'; return; }
+                if (!emailRx.test(val)) { footerError.textContent = 'Please enter a valid email address.'; return; }
+                footerError.textContent = '';
+                footerEmail.value = '';
+                window.location.href = './error.html';
+            });
+        }
+
+        // ── Fade-in observer ──
+        const fadeObs = new IntersectionObserver((entries, obs) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.h2-fade').forEach(el => fadeObs.observe(el));
+    </script>
+
+
+    <!-- Global Cart Badge Logic -->
+    <script>
+        function updateGlobalCartBadge() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('stackly-cart') || '[]');
+                let totalQty = 0;
+                cart.forEach(item => totalQty += (item.qty || 1));
+                const badges = document.querySelectorAll('.global-cart-badge');
+                badges.forEach(badge => {
+                    if (totalQty > 0) {
+                        badge.style.display = 'flex';
+                        badge.textContent = totalQty;
+                    } else {
+                        badge.style.display = 'none';
+                        badge.textContent = '';
+                    }
+                });
+            } catch(e) {}
+        }
+        updateGlobalCartBadge();
+        window.addEventListener('storage', updateGlobalCartBadge);
+    </script>
+</body>
+
+</html>

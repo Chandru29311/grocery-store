@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Stackly</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230c1222'/><text x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-size='20' font-weight='800' fill='%230d9488'>S</text></svg>">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/error.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <script>
+        if (localStorage.getItem('freshmart-theme') === 'light') {
+            document.body.classList.add('light-theme');
+        }
+    </script>
+
+    <div id="page-loader">
+        <div class="loader-content">
+            <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 60px; width: auto;">
+        </div>
+    </div>
+
+    <main class="error-wrapper">
+        <div class="error-content fade-in visible">
+            <div style="margin-bottom: 2rem; display: block; text-align: center;">
+                <img src="../assets/Logo/logo.webp" alt="Stackly Logo" class="brand-logo" style="height: 40px; width: auto;">
+            </div>
+
+            <h1 class="error-code">404</h1>
+            <h2 class="error-title">Page Not Found</h2>
+            <p class="error-desc">The page you are looking for might have been removed, had its name changed, or is
+                temporarily unavailable.</p>
+
+            <a href="./home2.html" class="btn btn-primary">Return to Home</a>
+        </div>
+    </main>
+
+    <script>
+        // Full Page Loader Logic for the return button
+        window.addEventListener('load', () => {
+            const loader = document.getElementById('page-loader');
+            loader.style.opacity = '0';
+            setTimeout(() => { loader.style.display = 'none'; }, 300);
+        });
+
+        
+    </script>
+
+    <!-- Global Cart Badge Logic -->
+    <script>
+        function updateGlobalCartBadge() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('stackly-cart') || '[]');
+                let totalQty = 0;
+                cart.forEach(item => totalQty += (item.qty || 1));
+                const badges = document.querySelectorAll('.global-cart-badge');
+                badges.forEach(badge => {
+                    if (totalQty > 0) {
+                        badge.style.display = 'flex';
+                        badge.textContent = totalQty;
+                    } else {
+                        badge.style.display = 'none';
+                        badge.textContent = '';
+                    }
+                });
+            } catch(e) {}
+        }
+        updateGlobalCartBadge();
+        window.addEventListener('storage', updateGlobalCartBadge);
+    </script>
+</body>
+
+</html>

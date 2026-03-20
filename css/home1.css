@@ -1,0 +1,138 @@
+/* ===================================================
+   HOME 1 — Left-aligned, offset layout, unique grocery style
+   Distinct from Home 2 (center/carousel) 
+   =================================================== */
+
+/* Page-level: left-biased alignment, wider left margins */
+.home1-page .container {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: clamp(20px, 5vw, 80px);
+    padding-right: clamp(20px, 5vw, 60px);
+    max-width: 1400px;
+}
+
+/* Hero: left-aligned content, offset from center */
+.home1-hero .hero-content {
+    text-align: left;
+    align-items: flex-start;
+    margin-left: 0;
+    max-width: 650px;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.home1-hero .hero-text h1 {
+    text-align: left;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+}
+
+.home1-hero .hero-text p {
+    margin-left: 0;
+    margin-right: 0;
+    text-align: left;
+}
+
+.home1-hero .hero-btns {
+    justify-content: flex-start;
+}
+
+/* Section headings: left-aligned */
+.home1-page .featured-header,
+.home1-page .center-aligned {
+    text-align: left;
+}
+
+.home1-page .featured-header h1 {
+    color: var(--text-main);
+}
+
+.home1-page .featured-header p {
+    color: var(--text-main);
+    opacity: 0.9;
+}
+
+.home1-page .center-aligned p {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* Product grid: simple equal columns, left-aligned */
+.home1-grid.product-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Partners/slider: left alignment */
+.home1-page .partners-section .container {
+    text-align: left;
+}
+
+/* ── RESPONSIVE — Ordered: 1024px → 768px → 425.6px → 375.2px ── */
+
+@media (max-width: 1024px) {
+    .home1-hero .hero-content {
+        margin-left: 4%;
+        max-width: 600px;
+    }
+
+    .home1-grid.product-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .home1-hero .hero-content {
+        margin-left: 0;
+        text-align: center;
+        align-items: center;
+        max-width: 100%;
+        padding-top: 60px;
+    }
+
+    .home1-hero .hero-text h1 {
+        text-align: center;
+    }
+
+    .home1-hero .hero-text p {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .home1-hero .hero-btns {
+        justify-content: center;
+    }
+
+    .home1-page .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .home1-grid.product-grid-layout {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media (max-width: 425.6px) {
+    .home1-hero .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .home1-grid.product-grid-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 375.2px) {
+    .home1-hero .hero-text h1 {
+        font-size: 1.8rem;
+    }
+}
